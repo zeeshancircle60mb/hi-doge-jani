@@ -7,8 +7,8 @@
     "node": ">=18.0.0"
   },
   "scripts": {
-    "start": "node server.js",
-    "dev": "node server.js"
+    "start": "https://hi-doge-jani.onrender.com",
+    "dev": "https://hi-doge-jani.onrender.com"
   },
   "keywords": [],
   "author": "",
