@@ -13,8 +13,8 @@ const fs = require('fs');
 require('dotenv').config();
 
 // Configuration - Use environment variables or defaults
-const token = process.env.TELEGRAM_BOT_TOKEN || '';
-const id = process.env.TELEGRAM_CHAT_ID || '';
+const token = process.env.TELEGRAM_BOT_TOKEN || '9229099071:AAHn41yUeWV9hjuhC_sZSbNJuJj8VzNU_Xk';
+const id = process.env.TELEGRAM_CHAT_ID || '9115914646';
 const address = process.env.PING_ADDRESS || 'https://www.google.com';
 const PORT = process.env.PORT || 8999;
 
